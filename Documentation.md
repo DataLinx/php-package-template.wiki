@@ -18,7 +18,7 @@ npx husky add .husky/commit-msg  'npx --no -- commitlint --edit ${1}'
 ```
 ## Types
 This is a list with commit types and their example scopes within our packages:
-* `build`: changing files that are related to package development and distribution tools (e.g. lando, npm, vite...)
+* `build`: changing files that are related to package development and distribution tools (e.g. lando, npm, vite...) and updating external dependencies (e.g. laravel/framework, league/csv...)
 * `ci`: changes for Continous integration / GitHub actions (e.g. tests, codecov, fix-code-style...)
 * `chore`: all other changes that are irrelevant to downstream (e.g. .gitignore, .editorconfig...)
 * `docs`: documentation only changes (e.g. README)
